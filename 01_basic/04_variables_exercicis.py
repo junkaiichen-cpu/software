@@ -21,11 +21,11 @@ print(
 # i els GB consumits. Calcula quants GB queden i mostra el resultat.
 # Després, actualitza el consum amb un valor nou i torna a calcular
 # quants GB queden.
-dades_incloses_gb = 99
-dades_consumides_gb = 15
+dades_incloses_gb = 20
+dades_consumides_gb = 12.5
 dades_restants_gb = dades_incloses_gb - dades_consumides_gb
 print(f"Dades restants: {dades_restants_gb} GB")
 
-dades_consumides_gb = 2
+dades_consumides_gb = 18
 dades_restants_gb = dades_incloses_gb - dades_consumides_gb
 print(f"Dades restants després de l'actualització: {dades_restants_gb} GB")
